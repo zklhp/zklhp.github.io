@@ -9,7 +9,15 @@
 
     <url>
         <loc>https://chriszheng.science/2026/11/03/Recent-thoughts-2026-11-03/</loc>
-        <lastmod>2026-11-11T14:05:10.521Z</lastmod>
+        <lastmod>2026-11-19T05:34:08.376Z</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.6</priority>
+
+    </url>
+
+    <url>
+        <loc>https://chriszheng.science/2022/03/12/Recent-thoughts-2022-03-12/</loc>
+        <lastmod>2026-11-18T16:22:18.837Z</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.6</priority>
 
@@ -418,14 +426,6 @@
     <url>
         <loc>https://chriszheng.science/2021/06/04/Recent-thoughts-2021-06-04/</loc>
         <lastmod>2025-02-24T19:05:32.318Z</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.6</priority>
-
-    </url>
-
-    <url>
-        <loc>https://chriszheng.science/2022/03/12/Recent-thoughts-2022-03-12/</loc>
-        <lastmod>2025-02-21T14:29:04.476Z</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.6</priority>
 
