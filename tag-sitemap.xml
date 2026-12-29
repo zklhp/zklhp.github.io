@@ -2257,13 +2257,6 @@
     </url>
 
     <url>
-        <loc>https://chriszheng.science/tags/ORCA/</loc>
-        <lastmod>2026-11-02T16:51:01.532Z</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.2</priority>
-    </url>
-
-    <url>
         <loc>https://chriszheng.science/tags/Emacs/</loc>
         <lastmod>2026-11-08T13:37:32.837Z</lastmod>
         <changefreq>weekly</changefreq>
@@ -2272,13 +2265,6 @@
 
     <url>
         <loc>https://chriszheng.science/tags/%25E7%25BD%2591%25E7%25AB%2599%25E4%25BF%25A1%25E6%2581%25AF/</loc>
-        <lastmod>2026-11-08T13:37:32.837Z</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.2</priority>
-    </url>
-
-    <url>
-        <loc>https://chriszheng.science/tags/%25E7%25A7%2591%25E5%25AD%25A6%25E7%25A0%2594%25E7%25A9%25B6/</loc>
         <lastmod>2026-11-08T13:37:32.837Z</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.2</priority>
@@ -2327,15 +2313,29 @@
     </url>
 
     <url>
+        <loc>https://chriszheng.science/tags/ORCA/</loc>
+        <lastmod>2026-12-29T07:38:55.634Z</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.2</priority>
+    </url>
+
+    <url>
         <loc>https://chriszheng.science/tags/%25E8%25BF%2591%25E6%2580%259D%25E5%25BD%2595/</loc>
-        <lastmod>2026-11-19T05:34:08.376Z</lastmod>
+        <lastmod>2026-12-29T07:38:55.634Z</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.2</priority>
+    </url>
+
+    <url>
+        <loc>https://chriszheng.science/tags/%25E7%25A7%2591%25E5%25AD%25A6%25E7%25A0%2594%25E7%25A9%25B6/</loc>
+        <lastmod>2026-12-29T07:38:55.634Z</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.2</priority>
     </url>
 
     <url>
         <loc>https://chriszheng.science/tags/AI/</loc>
-        <lastmod>2026-11-19T05:34:08.376Z</lastmod>
+        <lastmod>2026-12-29T07:38:55.634Z</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.2</priority>
     </url>
