@@ -472,13 +472,6 @@
     </url>
 
     <url>
-        <loc>https://chriszheng.science/tags/%25E6%258E%2592%25E7%2589%2588/</loc>
-        <lastmod>2022-03-23T00:32:20.000Z</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.2</priority>
-    </url>
-
-    <url>
         <loc>https://chriszheng.science/tags/Debian/</loc>
         <lastmod>2022-03-23T00:32:20.000Z</lastmod>
         <changefreq>weekly</changefreq>
@@ -1208,13 +1201,6 @@
 
     <url>
         <loc>https://chriszheng.science/tags/%25E7%2588%25B1%25E5%25A5%25BD/</loc>
-        <lastmod>2022-03-23T00:32:20.000Z</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.2</priority>
-    </url>
-
-    <url>
-        <loc>https://chriszheng.science/tags/%25E5%2586%2599%25E4%25BD%259C%25E9%25A3%258E%25E6%25A0%25BC/</loc>
         <lastmod>2022-03-23T00:32:20.000Z</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.2</priority>
@@ -2313,29 +2299,43 @@
     </url>
 
     <url>
+        <loc>https://chriszheng.science/tags/%25E6%258E%2592%25E7%2589%2588/</loc>
+        <lastmod>2026-12-31T14:17:43.579Z</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.2</priority>
+    </url>
+
+    <url>
+        <loc>https://chriszheng.science/tags/%25E5%2586%2599%25E4%25BD%259C%25E9%25A3%258E%25E6%25A0%25BC/</loc>
+        <lastmod>2026-12-31T14:17:43.579Z</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.2</priority>
+    </url>
+
+    <url>
         <loc>https://chriszheng.science/tags/ORCA/</loc>
-        <lastmod>2026-12-31T13:07:23.271Z</lastmod>
+        <lastmod>2026-12-31T15:45:38.582Z</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.2</priority>
     </url>
 
     <url>
         <loc>https://chriszheng.science/tags/%25E8%25BF%2591%25E6%2580%259D%25E5%25BD%2595/</loc>
-        <lastmod>2026-12-31T13:07:23.271Z</lastmod>
+        <lastmod>2026-12-31T15:45:38.582Z</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.2</priority>
     </url>
 
     <url>
         <loc>https://chriszheng.science/tags/%25E7%25A7%2591%25E5%25AD%25A6%25E7%25A0%2594%25E7%25A9%25B6/</loc>
-        <lastmod>2026-12-31T13:07:23.271Z</lastmod>
+        <lastmod>2026-12-31T15:45:38.582Z</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.2</priority>
     </url>
 
     <url>
         <loc>https://chriszheng.science/tags/AI/</loc>
-        <lastmod>2026-12-31T13:07:23.271Z</lastmod>
+        <lastmod>2026-12-31T15:45:38.582Z</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.2</priority>
     </url>

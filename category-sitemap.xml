@@ -36,13 +36,6 @@
     </url>
 
     <url>
-        <loc>https://chriszheng.science/categories/%25E5%25AD%2597%25E4%25BD%2593%25E6%258E%2592%25E5%258D%25B0/</loc>
-        <lastmod>2022-03-23T00:32:20.000Z</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.2</priority>
-    </url>
-
-    <url>
         <loc>https://chriszheng.science/categories/Shadowsocks/</loc>
         <lastmod>2022-03-23T00:32:20.000Z</lastmod>
         <changefreq>weekly</changefreq>
@@ -141,8 +134,15 @@
     </url>
 
     <url>
+        <loc>https://chriszheng.science/categories/%25E5%25AD%2597%25E4%25BD%2593%25E6%258E%2592%25E5%258D%25B0/</loc>
+        <lastmod>2026-12-31T14:17:43.579Z</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.2</priority>
+    </url>
+
+    <url>
         <loc>https://chriszheng.science/categories/%25E8%25BF%2591%25E6%2580%259D%25E5%25BD%2595/</loc>
-        <lastmod>2026-12-31T13:07:23.271Z</lastmod>
+        <lastmod>2026-12-31T15:45:38.582Z</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.2</priority>
     </url>
